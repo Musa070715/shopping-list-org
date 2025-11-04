@@ -1,5 +1,4 @@
 äpfel
-	Normal
 birnen
 bier
 leberkäse
